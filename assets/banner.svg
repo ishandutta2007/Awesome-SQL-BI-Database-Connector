@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <!-- Main gradient background -->
@@ -55,18 +56,20 @@
       <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.8"/>
       <stop offset="100%" style="stop-color:#38bdf8;stop-opacity:0"/>
     </radialGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
   </defs>
   
   <!-- Background -->
   <rect width="1200" height="300" fill="url(#bgGradient)"/>
   
   <!-- Subtle grid pattern -->
-  <g opacity="0.03">
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
-    </pattern>
-    <rect width="1200" height="300" fill="url(#grid)">
-      <animate attributeName="x" values="0;40" dur="20s" repeatCount="indefinite"/>
+  <g opacity="0.05">
+    <rect x="-40" width="1280" height="300" fill="url(#grid)">
+      <animate attributeName="x" values="-40;0" dur="20s" repeatCount="indefinite"/>
     </rect>
   </g>
   
@@ -74,38 +77,38 @@
   <g id="particles">
     <!-- Particle 1 -->
     <circle cx="100" cy="80" r="3" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="100;110;100" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="100;110;100" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
     </circle>
     <!-- Particle 2 -->
     <circle cx="300" cy="150" r="2" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="150;130;150" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="300;315;300" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="150;130;150" dur="3.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="300;315;300" dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.5s" repeatCount="indefinite"/>
     </circle>
     <!-- Particle 3 -->
     <circle cx="500" cy="60" r="4" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="60;45;60" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="500;510;500" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="60;45;60" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="500;510;500" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
     </circle>
     <!-- Particle 4 -->
     <circle cx="700" cy="200" r="2.5" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="200;185;200" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="700;712;700" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="200;185;200" dur="3.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="700;712;700" dur="4.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
     </circle>
     <!-- Particle 5 -->
     <circle cx="900" cy="90" r="3" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="90;75;90" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="900;910;900" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="90;75;90" dur="4.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="900;910;900" dur="5.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.5;0.9;0.5" dur="3.5s" repeatCount="indefinite"/>
     </circle>
     <!-- Particle 6 -->
     <circle cx="1100" cy="160" r="2" fill="url(#particleGradient)">
-      <animate attributeName="cy" values="160;145;160" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
-      <animate attributeName="cx" values="1100;1110;1100" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="160;145;160" dur="3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="1100;1110;1100" dur="4.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
       <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.8s" repeatCount="indefinite"/>
     </circle>
   </g>
@@ -146,12 +149,12 @@
   
   <!-- Title -->
   <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#textGradient)" filter="url(#glow)">
-    Awesome SQL & BI Database Connectors
+    Awesome SQL &amp; BI Database Connectors
   </text>
   
   <!-- Subtitle -->
   <text x="600" y="165" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" filter="url(#subtleGlow)">
-    Curated Ecosystem of SaaS Platforms & Open-Source Tools for SQL-to-BI Connectivity
+    Curated Ecosystem of SaaS Platforms &amp; Open-Source Tools for SQL-to-BI Connectivity
   </text>
   
   <!-- Bottom accent line with animation -->
