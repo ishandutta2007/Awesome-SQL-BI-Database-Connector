@@ -28,6 +28,7 @@
 - [➕ Additional Strong Open-Source Options](#-additional-strong-open-source-options)
 - [🛠️ Frameworks for Building Custom Systems](#️-frameworks-for-building-custom-systems)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support This Project](#-support-this-project)
 - [⚠️ Disclaimer](#️-disclaimer)
 - [📈 Star History](#-star-history)
 
@@ -123,6 +124,26 @@ Combine these building blocks for a complete open-source SQL & BI Database Conne
 2. **Add/edit entries** in `README.md` (follow existing table format).
 3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), or star count (for OSS).
 4. **Submit PR** with a short explanation.
+
+---
+
+## 💖 Support This Project
+
+If you find this curated list helpful, please consider supporting it:
+
+- ⭐ **Star** this repository to show your appreciation
+- 🍴 **Fork** it to create your own customized version
+- 📢 **Share** it with colleagues and on social media
+- 🐛 **Report issues** or suggest improvements via GitHub Issues
+- 💡 **Contribute** by adding new tools or updating existing entries
+
+If you'd like to directly support the maintainer's work, you can buy me a coffee via GitHub Sponsors:
+
+<p align="center">
+  <a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-ishandutta2007-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor ishandutta2007" /></a>
+</p>
+
+Your support helps keep this list updated and maintained. Thank you! 🙏
 
 ---
 
