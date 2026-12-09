@@ -63,9 +63,9 @@ The **SQL & BI Database Connector market** is estimated at **$15-20B globally** 
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars descending • Badges link to stargazers page*
+*Sorted by GitHub_Stars descending • Badges link to stargazers page*
 
-| # | Project | Stars | Description |
+| # | Project | GitHub_Stars | Description |
 |---|---------|-------|-------------|
 | 1 | **[Apache Superset](https://github.com/apache/superset)** [![Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 75,849 ⭐ | Enterprise-ready open-source BI platform powered by SQLAlchemy, supporting 50+ database drivers and dialects out of the box for self-service SQL visualization. |
 | 2 | **[DBeaver Community](https://github.com/dbeaver/dbeaver)** [![Stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers) | 52,651 ⭐ | Universal open-source SQL client and database management tool supporting 100+ relational, NoSQL, and analytical databases via JDBC drivers. |
@@ -93,7 +93,7 @@ The **SQL & BI Database Connector market** is estimated at **$15-20B globally** 
 
 ## ➕ Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[MindsDB](https://github.com/mindsdb/mindsdb)** [![Stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers) | ~24,000 ⭐ | Open-source AI and federated SQL layer exposing 200+ databases and SaaS applications as virtual MySQL/PostgreSQL tables. |
 | **[Nango](https://github.com/nango/nango)** [![Stars](https://img.shields.io/github/stars/nango/nango?style=social&color=white)](https://github.com/nango/nango/stargazers) | ~3,000 ⭐ | Open-source OAuth and API sync infrastructure simplifying custom SaaS-to-SQL connector development. |
@@ -122,7 +122,7 @@ Combine these building blocks for a complete open-source SQL & BI Database Conne
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), or star count (for OSS).
+3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), or Stars_Count (for OSS).
 4. **Submit PR** with a short explanation.
 
 ---
@@ -149,7 +149,7 @@ Your support helps keep this list updated and maintained. Thank you! 🙏
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes. Pricing, free tiers, and company metrics change frequently—always verify with vendor websites before making decisions. Open-source star counts are snapshots from December 2026. Inclusion does not imply endorsement.
+This list is curated for informational purposes. Pricing, free tiers, and company metrics change frequently—always verify with vendor websites before making decisions. Open-source Stars_Counts are snapshots from December 2026. Inclusion does not imply endorsement.
 
 ---
 
