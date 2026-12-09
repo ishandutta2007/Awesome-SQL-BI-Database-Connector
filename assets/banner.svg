@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Main gradient background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e293b;#0f172a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#1e3a5f">
+        <animate attributeName="stop-color" values="#1e3a5f;#2d5a87;#1e3a5f" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e293b;#0f172a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Accent gradient for text -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#0ea5e9;#38bdf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#06b6d4;#22d3ee" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#0ea5e9;#38bdf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Subtitle gradient -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8"/>
+      <stop offset="100%" style="stop-color:#64748b"/>
+    </linearGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Subtle glow for subtitle -->
+    <filter id="subtleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Floating particles -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#38bdf8;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)">
+      <animate attributeName="x" values="0;40" dur="20s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Floating animated particles -->
+  <g id="particles">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="80" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="100;110;100" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 2 -->
+    <circle cx="300" cy="150" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="150;130;150" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="300;315;300" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 3 -->
+    <circle cx="500" cy="60" r="4" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="60;45;60" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="500;510;500" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 4 -->
+    <circle cx="700" cy="200" r="2.5" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="200;185;200" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="700;712;700" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 5 -->
+    <circle cx="900" cy="90" r="3" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="90;75;90" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="900;910;900" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;0.9;0.5" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 6 -->
+    <circle cx="1100" cy="160" r="2" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="160;145;160" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="1100;1110;1100" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Flowing lines animation -->
+  <g stroke="url(#textGradient)" stroke-width="1" fill="none" opacity="0.15" stroke-linecap="round">
+    <path d="M 0 250 Q 300 180 600 250 T 1200 180">
+      <animate attributeName="d" values="M 0 250 Q 300 180 600 250 T 1200 180; M 0 230 Q 300 200 600 230 T 1200 200; M 0 250 Q 300 180 600 250 T 1200 180" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 280 Q 300 220 600 280 T 1200 220">
+      <animate attributeName="d" values="M 0 280 Q 300 220 600 280 T 1200 220; M 0 260 Q 300 240 600 260 T 1200 240; M 0 280 Q 300 220 600 280 T 1200 220" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Decorative connection nodes (pulsing) -->
+  <g>
+    <circle cx="200" cy="240" r="4" fill="#38bdf8" opacity="0.4">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="240" r="4" fill="#22d3ee" opacity="0.4">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="600" cy="240" r="4" fill="#38bdf8" opacity="0.4">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle cx="800" cy="240" r="4" fill="#22d3ee" opacity="0.4">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="1000" cy="240" r="4" fill="#38bdf8" opacity="0.4">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+  </g>
+  
+  <!-- Title -->
+  <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#textGradient)" filter="url(#glow)">
+    Awesome SQL & BI Database Connectors
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="165" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" filter="url(#subtleGlow)">
+    Curated Ecosystem of SaaS Platforms & Open-Source Tools for SQL-to-BI Connectivity
+  </text>
+  
+  <!-- Bottom accent line with animation -->
+  <g>
+    <line x1="400" y1="195" x2="800" y2="195" stroke="url(#textGradient)" stroke-width="3" stroke-linecap="round" opacity="0.6">
+      <animate attributeName="x1" values="400;350;400" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="800;850;800" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="350" y1="195" x2="850" y2="195" stroke="url(#textGradient)" stroke-width="1" stroke-linecap="round" opacity="0.3">
+      <animate attributeName="x1" values="350;300;350" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="850;900;850" dur="5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Tech tags floating -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="#38bdf8" opacity="0.7">
+    <text x="150" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">ODBC/JDBC</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="350" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">Flight SQL</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" begin="0.8s"/>
+    </text>
+    <text x="550" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">ADBC</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" begin="1.6s"/>
+    </text>
+    <text x="750" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">Federated SQL</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" begin="2.4s"/>
+    </text>
+    <text x="950" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">Semantic Layer</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" begin="3.2s"/>
+    </text>
+    <text x="1100" y="280" text-anchor="middle" opacity="0.5">
+      <tspan dy="0">ELT</tspan>
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" begin="4s"/>
+    </text>
+  </g>
+</svg>
